@@ -1,4 +1,4 @@
-z**ANALISIS PROSES AS-IS**
+**ANALISIS PROSES AS-IS**
 
 **Sistem Pelaporan Publik dan Transparansi Dana Donasi**
 
