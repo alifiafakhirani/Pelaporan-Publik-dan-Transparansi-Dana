@@ -50,12 +50,14 @@ Repositori resmi pengembangan subsistem **Portal Transparansi Publik** (Kelompok
 
 ## Struktur Dokumentasi (`/docs`)
 
-Seluruh artefak analisis dan desain perangkat lunak tersimpan terpusat pada direktori `/docs`:
+Seluruh artefak analisis, manajemen proyek, dan desain perangkat lunak tersimpan terpusat pada direktori `/docs`:
 
+* **Project Management:**
+  * [`docs/Project Management/`](docs/Project%20Management/) — Notulensi rapat koordinasi dan pelacakan progres Kelompok 12.
 * **Software Architect:**
   * [`docs/Software Architect/SAD_Kelompok12_Portal_Transparansi_Publik.md`](docs/Software%20Architect/SAD_Kelompok12_Portal_Transparansi_Publik.md) — Dokumen Desain Arsitektur Perangkat Lunak (SAD v0.1).
 * **Business Analyst:**
-  * [`docs/Business Analyst/`](docs/Business%20Analyst/) — Dokumen Analisis Proses As-Is, Diagram Alur, dan Functional Requirements.
+  * [`docs/Bussiness Analyst/`](docs/Bussiness%20Analyst/) — Dokumen Analisis Proses As-Is, Diagram Alur, dan Functional Requirements.
 
 ---
 
