@@ -8,12 +8,24 @@ Repositori resmi pengembangan subsistem **Portal Transparansi Publik** (Kelompok
 
 | Atribut | Keterangan |
 | :--- | :--- |
-| **Subsistem** | Portal Transparansi Publik (Kelompok 12 — Bobot Ringkas) |
+| **Subsistem** | Portal Transparansi Publik (Kelompok 12) |
 | **Modul Induk** | K10 — Pelaporan Publik dan Transparansi Dana |
 | **Tim Pendamping** | Tim 4 — Portofolio Penerima Manfaat dan Transparansi |
 | **Kapabilitas Platform** | Keamanan & Kepatuhan UU PDP |
-| **PIC Software Architect** | Rahmawati (MISI.506) |
 | **Acuan Kebutuhan** | Berita Acara BMT-KKS-001 (12 November 2026) |
+
+---
+
+## Tim Pengembang & Pendamping
+
+### Pendamping Semester 5 (Tim 4)
+* **Rahmawati** — Project Manager (PM), Software Architect (SA), & DevOps Engineer (MISI.506)
+
+### Anggota Kelompok 12 (Semester 3 — MISI.302–305)
+1. **Alifiya Fakhirani Hermawan**
+2. **Rian Fahmi**
+3. **Ahmad Nurul**
+4. **Abdurahman**
 
 ---
 
