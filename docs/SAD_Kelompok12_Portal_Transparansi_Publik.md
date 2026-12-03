@@ -10,7 +10,7 @@ Proyek Terintegrasi Baitulmal Tazkia (BMTZ), mengacu pada Berita Acara BMT-KKS-0
 | Kelompok | 12 (bobot ringkas 3 orang) |
 | Mata kuliah | Analisis dan Perancangan Sistem Informasi (MISI.506) |
 | Tim pendamping | Tim 4 Pendamping Semester 5 (Portofolio Penerima Manfaat dan Transparansi) |
-| PIC arsitektur | Lead Software Architect Tim 4 Pendamping |
+| PIC arsitektur | Rahmawati — Lead Software Architect Tim 4 Pendamping |
 | Versi | 0.1 (draf untuk audit RC-1) |
 | Tanggal | 3 Desember 2026 |
 | Status | DRAF. Keputusan bertanda **[PERLU KONFIRMASI]** belum disepakati dengan pihak terkait (lihat Bab 11) |
